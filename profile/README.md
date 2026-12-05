@@ -10,4 +10,4 @@
 nothing yet. something's moving down there.
 
 ### elsewhere
-[x.com/szopworks](https://x.com/szopworks)
+[x](https://x.com/szopworks) · [bluesky](https://bsky.app/profile/szopworks.bsky.social) · [itch.io](https://szopworks.itch.io/) · [youtube](https://www.youtube.com/@szopworks) · [tiktok](https://www.tiktok.com/@szopworks) · [instagram](https://www.instagram.com/szopworks/)
