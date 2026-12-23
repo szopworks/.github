@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo_transparent.png" width="260" alt="szopworks">
+  <img src="readme-logo-for-dark-theme.png" width="260" alt="szopworks">
 </p>
 
 <p align="center">games and apps from below.</p>
