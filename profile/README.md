@@ -18,6 +18,6 @@ nothing yet. something's moving down there.
 for windows 10 and 11. the first release is coming soon, and it will be listed under [releases](https://github.com/szopworks/etch/releases).
 
 ### elsewhere
-[x](https://x.com/szopworks) &nbsp; [bluesky](https://bsky.app/profile/szopworks.bsky.social) &nbsp; [itch.io](https://szopworks.itch.io/) &nbsp; [youtube](https://www.youtube.com/@szopworks) &nbsp; [tiktok](https://www.tiktok.com/@szopworks) &nbsp; [instagram](https://www.instagram.com/szopworks/)
+[szopworks.com](https://szopworks.com) &nbsp; [x](https://x.com/szopworks) &nbsp; [bluesky](https://bsky.app/profile/szopworks.com) &nbsp; [itch.io](https://szopworks.itch.io/) &nbsp; [youtube](https://www.youtube.com/@szopworks) &nbsp; [tiktok](https://www.tiktok.com/@szopworks) &nbsp; [instagram](https://www.instagram.com/szopworks/)
 
 <p align="center"><sub>szop is polish for raccoon. you say it like "shop".</sub></p>
